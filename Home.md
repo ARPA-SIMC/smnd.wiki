@@ -1,7 +1,3 @@
-### Testing the wiki
+## SMND - Software for Meteorology, Normally Distributed
 
-This is the [homepage of our organization](http://www.arpa.emr.it/), now I try to link to another wiki page with relative links: [vg6d_transform manpage](vg6d_transformManpage).
-A new line in the same paragraph.
-
-A new line in another paragraph?
-
+This is the wiki access page for the SMND project, the wiki is quite empty at the moment, the only useful page is the one about [building the software autonomously](BuildDoc).
