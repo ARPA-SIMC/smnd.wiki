@@ -4,16 +4,16 @@
 
 > The build process has been tested on a Fedora 20 x84_64 GNU/Linux distribution, it is not supported on other distros/platforms at the moment.
 
-If you wish to build all the software packages on your own, you should download a copy of the SMND source package (which does not include the real software sources, just the build system) in the [release section](https://github.com/dcesari/smnd/releases) of the project, install the required [list of dependencies](ListOfDependencies), including the gcc compiler collection version >= 4.8 and the `wget` command and run the following list of commands:
+If you wish to build all the software packages on your own, you should download a copy of the SMND source package (which does not include the real software sources, just the build system) in the [release section](https://github.com/dcesari/smnd/releases) of the project, install the required [list of dependencies](ListOfDependencies), including the gcc compiler collection version >= 4.8 and the `wget` command, and run the following list of commands:
 
 ```
 # untar (or unzip)
 tar -zxvf v0.9.tar.gz
 cd smnd-0.9
-# download and setup the source packages
-install_from_source -d
+# download and setup the source packages (only missing sources are downloaded)
+install_from_source.sh -d
 # build all the packages and install in $PREFIX
-PREFIX=$HOME/smnd_install install_from_source -b
+PREFIX=$HOME/smnd_install install_from_source.sh -b
 ```
 
 At this point you have a working local installation in `$PREFIX` and a profile file installed in `$HOME/smnd_profile`, no other parts of the filesystem are touched; in order to run any command of the SMND collection, you have to preliminary source the profile once with `. $HOME/smnd_profile` in the working session.
@@ -22,7 +22,7 @@ At this point you can create a binary package for deployment on an analogous sys
 
 ```
 # make a binary package
-PREFIX=$HOME/installdir install_from_source -p
+PREFIX=$HOME/installdir install_from_source.sh -p
 ```
 
 When you unpack the binary package on a different system or when you relocate an installation after a build, you have to run the `install_from_bin.sh` script located in the main installation directory in order to recreate the profile for the new or relocated installation.
@@ -33,9 +33,9 @@ If you wish to deploy an installation in a system different from the one where t
 
 ```
 # make the installation universal
-PREFIX=$HOME/installdir install_from_source -b
+PREFIX=$HOME/installdir install_from_source.sh -u
 # make a binary package
-PREFIX=$HOME/installdir install_from_source -p
+PREFIX=$HOME/installdir install_from_source.sh -p
 ```
 
 this will embed in the binary package all the shared libraries upon which the executables depend and create wrappers to executables where the environment is properly set up.
@@ -44,5 +44,14 @@ this will embed in the binary package all the shared libraries upon which the ex
 
 ```
 # make a source package
-PREFIX=$HOME/installdir install_from_source -s
+PREFIX=$HOME/installdir install_from_source.sh -s
+```
+
+### Cleaning up ###
+
+```
+# remove build directories
+install_from_source.sh -c
+# remove source files
+install_from_source.sh -l
 ```
