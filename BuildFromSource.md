@@ -10,13 +10,13 @@ If you wish to build all the software packages on your own, you should download 
 # untar (or unzip)
 tar -zxvf v0.9.tar.gz
 cd smnd-0.9
-# download and setup the source packages (only missing sources are downloaded)
+# download and setup the source packages (only missing sources are downloaded, wget must be configured to work)
 install_from_source.sh -d
-# build all the packages and install in $PREFIX
+# build all the packages and install in $PREFIX (takes a long time)
 PREFIX=$HOME/smnd_install install_from_source.sh -b
 ```
 
-At this point you have a working local installation in `$PREFIX` and a profile file installed in `$HOME/smnd_profile`, no other parts of the filesystem are touched; in order to run any command of the SMND collection, you have to preliminary source the profile once with `. $HOME/smnd_profile` in the working session.
+If you are lucky, at this point you have a working local installation in `$PREFIX` and a profile file installed in `$HOME/smnd_profile`, no other parts of the filesystem are touched; in order to run any command of the SMND collection, you have to preliminary source the profile once with `. $HOME/smnd_profile` in the working session.
 
 At this point you can create a binary package for deployment on an analogous system with the command:
 
