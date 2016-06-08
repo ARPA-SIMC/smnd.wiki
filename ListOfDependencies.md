@@ -25,4 +25,4 @@ netcdf-cxx-devel, nspr-devel, nss-devel, nss-softokn-freebl-devel,
 nss-util-devel, openldap-devel, pcre-devel, popt-devel,
 shapelib-devel, sqlite-devel, unixODBC-devel, zlib-devel,
 jasper-devel, krb5-devel, mariadb-devel, openjpeg-devel,
-openssl-devel, postgresql-devel, xz-devel.
+openssl-devel, patch, postgresql-devel, xz-devel.
