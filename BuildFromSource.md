@@ -2,7 +2,7 @@
 
 ### Building and installing ###
 
-> The build process has been tested on a Fedora 20 x84_64 GNU/Linux distribution, it is not supported on other distros/platforms at the moment.
+> The build process has been tested on Fedora 20 and 23 x84_64 GNU/Linux distributions, it is not supported on other distros/platforms at the moment.
 
 If you wish to build all the software packages on your own, you should download a copy of the SMND source package (which does not include the real software sources, just the build system) in the [release section](https://github.com/dcesari/smnd/releases) of the project, install the required [list of dependencies](ListOfDependencies), including the gcc compiler collection version >= 4.8 and the `wget` command, and run the following list of commands:
 
