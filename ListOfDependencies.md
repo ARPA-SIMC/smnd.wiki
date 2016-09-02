@@ -9,9 +9,9 @@ The following packages have to be installed on the system where you are going to
 cyrus-sasl-lib, geos, glibc, hdf5, jasper-libs, keyutils-libs, krb5-libs,
 libcom_err, libcurl, libgcc, libgfortran, libidn, libjpeg-turbo,
 libpng, libquadmath, libselinux, libssh2, libstdc++, libtool-ltdl,
-lua, mariadb-libs, netcdf, netcdf-cxx, nspr, nss, nss-softokn-freebl,
+lua, lzo, mariadb-libs, ncurses-libs, netcdf, netcdf-cxx, nspr, nss, nss-softokn-freebl,
 nss-util, openjpeg-libs, openldap, openssl-libs, pcre, popt,
-postgresql-libs, shapelib, sqlite, unixODBC, xz-libs, zlib.
+postgresql-libs, readline, shapelib, sqlite, unixODBC, xz-libs, zlib.
 
 #### Build dependencies ####
 
@@ -21,9 +21,9 @@ gcc* >=4.8, wget, make, patch, autoconf, automake, libtool, gperf, help2man, fil
 geos-devel, glibc-devel, hdf5-devel, keyutils-libs-devel,
 libcom_err-devel, libcurl-devel, libidn-devel, libjpeg-turbo-devel,
 libpng-devel, libquadmath-devel, libselinux-devel, libssh2-devel,
-libstdc++-devel, libtool-ltdl-devel, lua-devel, netcdf-devel,
+libstdc++-devel, libtool-ltdl-devel, lzo-devel, lua-devel, netcdf-devel,
 netcdf-cxx-devel, nspr-devel, nss-devel, nss-softokn-freebl-devel,
 nss-util-devel, openldap-devel, pcre-devel, popt-devel,
 shapelib-devel, sqlite-devel, unixODBC-devel, zlib-devel,
 jasper-devel, krb5-devel, mariadb-devel, openjpeg-devel,
-openssl-devel, postgresql-devel, xz-devel.
+openssl-devel, postgresql-devel, readline-devel, xz-devel.
