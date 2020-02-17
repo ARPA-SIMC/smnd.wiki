@@ -18,7 +18,7 @@ postgresql-libs, readline, shapelib, sqlite, unixODBC, xz-libs, zlib.
 The following packages have to be installed on the system where you are going to build the SMND collection, in addition to the previous package list:
 
 gcc* >=4.8, wget, make, patch, autoconf, automake, libtool, gperf, help2man, file,
-flex, geos-devel, glibc-devel, hdf5-devel, keyutils-libs-devel,
+flex, bison, geos-devel, glibc-devel, hdf5-devel, keyutils-libs-devel,
 libcom_err-devel, libcurl-devel, libidn-devel, libjpeg-turbo-devel,
 libpng-devel, libquadmath-devel, libselinux-devel, libssh2-devel,
 libstdc++-devel, libtool-ltdl-devel, lzo-devel, lua-devel, netcdf-devel,
